@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Rust modules: mod, pub, use</title>
+  <desc id="desc">mod defines network and client beneath the crate root. A use binding refers to the existing client module.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8bd5ca"/></marker></defs>
+  <rect width="1200" height="630" fill="#111827"/>
+  <text x="72" y="85" fill="#f9fafb" font-family="sans-serif" font-size="42" font-weight="700">Rust Module System</text>
+  <text x="74" y="128" fill="#9ca3af" font-family="monospace" font-size="24">mod · pub · use</text>
+  <g fill="none" stroke="#64748b" stroke-width="3"><path d="M 170 236 V 305 H 290"/><path d="M 370 336 V 405 H 490"/><path d="M 565 436 V 505 H 670"/></g>
+  <g fill="#1f2937" stroke="#475569" stroke-width="2"><rect x="100" y="180" width="180" height="56" rx="12"/><rect x="290" y="277" width="220" height="59" rx="12"/><rect x="490" y="377" width="200" height="59" rx="12"/><rect x="670" y="477" width="220" height="59" rx="12"/></g>
+  <g fill="#f9fafb" font-family="monospace" font-size="27"><text x="145" y="216">crate</text><text x="327" y="316">network</text><text x="539" y="416">client</text><text x="704" y="516">connect()</text></g>
+  <text x="540" y="315" fill="#fbbf24" font-family="monospace" font-size="23">mod network</text>
+  <text x="725" y="416" fill="#fbbf24" font-family="monospace" font-size="23">pub mod client</text>
+  <rect x="750" y="180" width="340" height="70" rx="12" fill="#173b3c" stroke="#8bd5ca" stroke-width="2"/>
+  <text x="778" y="223" fill="#b9f3e4" font-family="monospace" font-size="24">use ...::client;</text>
+  <path d="M 800 250 C 800 345 590 290 590 367" stroke="#8bd5ca" stroke-width="3" stroke-dasharray="8 7" fill="none" marker-end="url(#arrow)"/>
+  <text x="74" y="588" fill="#9ca3af" font-family="monospace" font-size="20">crate::network::client::connect()</text>
+</svg>
