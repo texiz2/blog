@@ -2,21 +2,19 @@
 import { getCollection, render } from 'astro:content';
 import MarkdownPostLayout from '../../layouts/MarkdownPostLayout.astro';
 import slugify from '../../utils/slugify';
-import { groupSeries } from '../../utils/series';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog');
-  const groups = groupSeries(posts);
   return posts.map((post) => ({
     params: { slug: post.data.slug ?? slugify(post.data.title) },
-    props: { post, seriesGroup: groups.find(group => group.id === post.data.series?.id) },
+    props: { post },
   }));
 }
 
-const { post, seriesGroup } = Astro.props;
+const { post } = Astro.props;
 const { Content } = await render(post);
 ---
 
-<MarkdownPostLayout frontmatter={post.data} seriesGroup={seriesGroup} currentId={post.id}>
+<MarkdownPostLayout frontmatter={post.data}>
   <Content />
 </MarkdownPostLayout>

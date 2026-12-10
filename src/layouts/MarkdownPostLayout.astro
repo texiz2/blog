@@ -1,7 +1,6 @@
 ---
 import BaseLayout from './BaseLayout.astro';
-import SeriesNavigation from '../components/SeriesNavigation.astro';
-const { frontmatter, seriesGroup, currentId } = Astro.props;
+const { frontmatter } = Astro.props;
 ---
 <BaseLayout pageTitle={frontmatter.title}>
   <article style="max-width: 800px;">
@@ -12,18 +11,15 @@ const { frontmatter, seriesGroup, currentId } = Astro.props;
       <span class="author">By {frontmatter.author}</span>
     </div>
     
-    {seriesGroup && <SeriesNavigation group={seriesGroup} currentId={currentId} />}
     <figure style="margin: 1.5rem 0;">
       <img src={frontmatter.image.url} alt={frontmatter.image.alt} style="border-radius: 5px; border: 1px solid #e5e5e5;" />
       <figcaption style="text-align: center; font-size: 0.9rem; color: #666; margin-top: 0.5rem;">{frontmatter.image.alt}</figcaption>
     </figure>
 
-    <p style="font-size: 1.1rem; color: #555; font-style: italic; margin: 1rem 0;">{frontmatter.description}</p>
 
     <div class="post-body" style="border-top: 1px solid #e5e5e5; padding-top: 1rem; margin-top: 1.5rem;">
       <slot />
     </div>
-    {seriesGroup && <SeriesNavigation group={seriesGroup} currentId={currentId} compact />}
   </article>
 </BaseLayout>
 

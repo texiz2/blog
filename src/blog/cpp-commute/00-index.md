@@ -7,10 +7,6 @@ image:
   url: "/images/cpp-commute-series.svg"
   alt: "C++ 출근길: 객체에서 기계어까지"
 tags: ["cpp", "systems", "cpp-commute"]
-series:
-  id: "cpp-commute"
-  title: "C++ 출근길"
-  order: 0
 
 ---
 

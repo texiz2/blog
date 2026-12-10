@@ -3,7 +3,6 @@ const path = Astro.url.pathname;
 ---
 <div id="main-menu" class="nav-links">
   <a href="/" aria-current={path === '/' || path === '/blog/' ? 'page' : undefined}>글 목록</a>
-  <a href="/series/" aria-current={path.startsWith('/series/') ? 'page' : undefined}>시리즈</a>
   <a href="/tags/" aria-current={path.startsWith('/tags/') ? 'page' : undefined}>태그</a>
   <a href="/about/" aria-current={path === '/about/' ? 'page' : undefined}>소개</a>
 </div>

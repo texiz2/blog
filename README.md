@@ -41,3 +41,11 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## Blog listing and search
+
+`/` and `/blog/` render one date-and-title list via `BlogIndex.astro`. Do not add series cards, standalone/series headings, or description previews: the author requested a minimal list with search instead. Article descriptions remain metadata for RSS; the article layout does not repeat an abstract.
+
+`/search-index.json` is generated at build time from each published article's title, tags, and Markdown body. Search loads this index on the first nonempty query, normalizes Unicode and case, and matches all whitespace-separated terms. Empty input restores every post. Without JavaScript or when fetching fails, article links remain accessible. Search runs in the browser and requires no external service.
+
+Series metadata and navigation were removed. Former series URLs redirect to the home page via `public/_redirects`; article URLs remain unchanged.

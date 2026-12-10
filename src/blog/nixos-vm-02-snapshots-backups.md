@@ -8,10 +8,6 @@ image:
   url: "/images/nixos-vm-recovery.png"
   alt: "시스템 구성의 복귀, VM 디스크 시점의 복귀, 독립 저장소에서의 복원을 서로 다른 복구 범위로 구분한 그림"
 tags: ["nixos", "virtualization", "vmware", "backup", "recovery"]
-series:
-  id: "nixos-vm-recovery"
-  title: "NixOS VM: 변경과 복구"
-  order: 2
 ---
 
 NixOS VM에서 설정을 변경한 뒤 편집하던 프로젝트 파일도 수정했다고 가정하겠습니다. 새 설정에 문제가 생겨 이전 세대로 돌아가면 시스템 구성은 복귀하지만 프로젝트 파일의 수정 내용은 남습니다. [1편](/posts/nixos-vm-01-generations-rollback/)에서 살펴본 세대가 사용자 파일 전체를 보관하지 않기 때문입니다.

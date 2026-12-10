@@ -8,10 +8,6 @@ image:
   url: "/images/cuda-commute-series.svg"
   alt: "프로그램의 표현, CUDA 소프트웨어, GPU 하드웨어의 관계"
 tags: ["cuda", "cpp", "gpu", "cuda-commute"]
-series:
-  id: "cuda-commute"
-  title: "CUDA 출근길"
-  order: 4
 
 ---
 

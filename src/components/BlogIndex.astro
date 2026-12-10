@@ -1,32 +1,64 @@
 ---
 import { getCollection } from 'astro:content';
-import { groupSeries, postUrl } from '../utils/series';
-const posts = await getCollection('blog');
-const series = groupSeries(posts);
-const standalone = posts.filter(p => !p.data.series).sort((a,b) => b.data.pubDate.getTime() - a.data.pubDate.getTime());
+import slugify from '../utils/slugify';
+const posts = (await getCollection('blog')).sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime() || a.id.localeCompare(b.id));
 ---
-<p class="reading-intro">컴퓨터와 소프트웨어를 이해하며 쌓아 가는 기록입니다.</p>
-<section aria-labelledby="series-title">
-  <h2 id="series-title">시리즈로 읽기</h2>
-  <div class="series-grid">
-    {series.map(group => (
-      <a class="series-card" href={`/series/${group.id}/`}>
-        <span class="series-count">{group.posts.length}개 글 · 순서대로 읽기</span>
-        <h3>{group.title}</h3>
-        <p>{group.posts[0].data.description}</p>
-      </a>
-    ))}
-  </div>
-</section>
-<section aria-labelledby="standalone-title">
-  <h2 class="section-heading" id="standalone-title">단독 글</h2>
-  <ul class="post-list">
-    {standalone.map(post => (
-      <li>
-        <time datetime={post.data.pubDate.toISOString()}>{post.data.pubDate.toLocaleDateString('ko-KR', { timeZone: 'Asia/Seoul' })}</time>
-        <h3><a href={postUrl(post)}>{post.data.title}</a></h3>
-        <p>{post.data.description}</p>
-      </li>
-    ))}
-  </ul>
-</section>
+<div class="blog-search" role="search" hidden>
+  <label for="post-search">글 검색</label>
+  <input id="post-search" type="search" placeholder="제목, 본문, 태그 검색" autocomplete="off" aria-controls="post-list" />
+  <p class="search-status" role="status" aria-live="polite" aria-atomic="true"></p>
+</div>
+<ul class="post-list" id="post-list">
+  {posts.map(post => (
+    <li data-post-url={`/posts/${post.data.slug ?? slugify(post.data.title)}/`}>
+      <time datetime={post.data.pubDate.toISOString()}>{post.data.pubDate.toLocaleDateString('sv-SE', { timeZone: 'Asia/Seoul' })}</time>
+      <a href={`/posts/${post.data.slug ?? slugify(post.data.title)}/`}>{post.data.title}</a>
+    </li>
+  ))}
+</ul>
+<script>
+  const container = document.querySelector<HTMLElement>('.blog-search')!;
+  const input = document.querySelector<HTMLInputElement>('#post-search')!;
+  const status = container.querySelector<HTMLElement>('.search-status')!;
+  const rows = [...document.querySelectorAll<HTMLElement>('[data-post-url]')];
+  const normalize = (value: string) => value.normalize('NFKC').toLocaleLowerCase().replace(/\s+/g, ' ').trim();
+  let index: Map<string, string> | undefined;
+  let loading: Promise<void> | undefined;
+  container.hidden = false;
+
+  async function update(): Promise<void> {
+    const query = normalize(input.value);
+    if (!query) {
+      rows.forEach(row => row.hidden = false);
+      status.textContent = '';
+      return;
+    }
+    if (!index) {
+      status.textContent = '검색 준비 중…';
+      try {
+        loading ??= fetch('/search-index.json').then(async response => {
+          if (!response.ok) throw new Error('Search unavailable');
+          const posts: { url: string; text: string }[] = await response.json();
+          index = new Map(posts.map(post => [post.url, normalize(post.text)]));
+        });
+        await loading;
+      } catch {
+        loading = undefined;
+        rows.forEach(row => row.hidden = false);
+        status.textContent = input.value.trim() ? '검색을 불러오지 못했습니다. 잠시 후 다시 입력해 주세요.' : '';
+        return;
+      }
+      // Use the latest query if typing continued while the index loaded.
+      return update();
+    }
+    const terms = query.split(' ');
+    let matches = 0;
+    rows.forEach(row => {
+      const text = index!.get(row.dataset.postUrl!) ?? '';
+      row.hidden = !terms.every(term => text.includes(term));
+      if (!row.hidden) matches++;
+    });
+    status.textContent = matches ? `${matches}개 글` : '검색 결과가 없습니다.';
+  }
+  input.addEventListener('input', update);
+</script>

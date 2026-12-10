@@ -8,10 +8,6 @@ image:
   url: "/images/nixos-generations.png"
   alt: "설정 원본을 빌드해 생성한 시스템을 세대별로 보관하며, 활성 시스템과 다음 부팅 대상을 따로 선택하는 구조"
 tags: ["nixos", "virtualization", "linux", "recovery"]
-series:
-  id: "nixos-vm-recovery"
-  title: "NixOS VM: 변경과 복구"
-  order: 1
 ---
 
 NixOS VM에 개발 도구를 하나 추가하려고 합니다. 설정을 수정하는 일은 어렵지 않지만, 변경 후 문제가 생겼을 때 어디까지 되돌릴 수 있는지는 별도로 알아야 합니다. 이 장에서는 작은 명령행 프로그램 하나를 추가하고 제거하면서, NixOS가 시스템 변경을 어떻게 보관하는지 살펴봅니다.

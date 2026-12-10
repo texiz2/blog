@@ -1,6 +1,5 @@
 import { getCollection } from 'astro:content';
 import slugify from '../utils/slugify';
-import { groupSeries } from '../utils/series';
 
 export async function GET(context) {
   const site = context.site?.toString() || '';
@@ -9,7 +8,6 @@ export async function GET(context) {
   const pages = [
     '/',
     '/blog/',
-    '/series/',
     '/about/',
     '/tags/',
   ];
@@ -19,8 +17,7 @@ export async function GET(context) {
   const uniqueTags = [...new Set(posts.map((p) => p.data.tags).flat())];
   const tagUrls = uniqueTags.map((t) => `/tags/${slugify(t)}/`);
 
-  const seriesUrls = groupSeries(posts).map(group => `/series/${group.id}/`);
-  const urls = [...pages, ...postUrls, ...tagUrls, ...seriesUrls];
+  const urls = [...pages, ...postUrls, ...tagUrls];
 
   const itemsXml = urls
     .map((url) => `  <url>\n    <loc>${site}${url}</loc>\n  </url>`)
