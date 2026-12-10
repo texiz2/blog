@@ -17,7 +17,7 @@ body {
 
 main {
   max-width: 900px;
-  margin: 0 auto;
+  margin: 3rem auto 0;
   padding: 1rem;
   width: 100%;
 }
@@ -298,8 +298,8 @@ body { isolation: isolate; min-height: 100vh; }
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  background: url('/images/storm-at-sea-background.png') center 60% / cover no-repeat;
-  filter: grayscale(0.42) saturate(0.95);
+  background: linear-gradient(rgb(37 105 111 / 11%), rgb(47 76 126 / 11%)), url('/images/storm-at-sea-background.png') center 60% / cover no-repeat;
+  filter: grayscale(0.36) saturate(1.08);
   opacity: 0.18;
 }
 @supports (mask-image: radial-gradient(circle, #000 1px, transparent 1px)) {
@@ -315,6 +315,7 @@ main { background: #fff; }
 header { background-color: rgb(250 250 250 / 88%); }
 .post-list time, .search-status { color: #606670; }
 @media (max-width: 600px) {
+  main { margin-top: 2rem; }
   .site-background { background-position: 55% center; }
   main { background: #fff; }
 }
