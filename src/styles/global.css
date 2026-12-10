@@ -299,7 +299,7 @@ body { isolation: isolate; min-height: 100vh; }
   z-index: -1;
   pointer-events: none;
   background: url('/images/storm-at-sea-background.png') center 60% / cover no-repeat;
-  filter: grayscale(0.85) saturate(0.3);
+  filter: grayscale(0.76) saturate(0.42);
   opacity: 0.18;
 }
 @supports (mask-image: radial-gradient(circle, #000 1px, transparent 1px)) {
