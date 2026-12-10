@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="760" viewBox="0 0 1100 760">
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="none" stroke="#487383" stroke-width="1.5"/></marker></defs>
+<rect width="1100" height="760" fill="#fff"/>
+<g font-family="sans-serif" fill="#202b35">
+<text x="45" y="52" font-size="29" font-weight="bold">하나의 실제 CPU에서 실행 상태를 전환합니다</text>
+<text x="45" y="91" font-size="18" fill="#63717b">Intel VT-x + Linux KVM 예제 · 모든 VM exit가 사용자 공간으로 반환되지는 않습니다.</text>
+<rect x="45" y="125" width="1010" height="85" rx="7" fill="#f6f7f8" stroke="#c1ccd3"/>
+<text x="70" y="160" font-size="22" font-weight="bold">QEMU의 vCPU 스레드</text>
+<text x="70" y="190" font-size="19">사용자 공간에서 KVM_RUN 호출</text>
+<path d="M260 210V255" stroke="#487383" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="45" y="265" width="1010" height="105" rx="7" fill="#eff4f6" stroke="#a7bdc7"/>
+<text x="70" y="303" font-size="22" font-weight="bold">KVM · VMX root</text>
+<text x="70" y="340" font-size="19">레지스터·VMCS 준비</text>
+<text x="640" y="303" font-size="22">Exit 이유에 따라 처리</text>
+<text x="640" y="340" font-size="19">매핑 복구 · 명령 처리 · 재개 준비</text>
+<path d="M260 370V440" stroke="#487383" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="280" y="412" font-size="19">VM entry</text>
+<path d="M850 440V375" stroke="#487383" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="865" y="412" font-size="19">VM exit</text>
+<rect x="45" y="450" width="1010" height="108" rx="7" fill="#f6f9f6" stroke="#b4c9bb"/>
+<text x="70" y="489" font-size="22" font-weight="bold">게스트 · VMX non-root</text>
+<text x="70" y="529" font-size="22">load → add → store</text>
+<text x="640" y="489" font-size="21">예: CPUID · EPT violation</text>
+<text x="640" y="529" font-size="19">조건에 맞는 사건에서 관리 측으로 전환</text>
+<text x="45" y="612" font-size="21" font-weight="bold">메모리 접근의 주소 변환</text>
+<text x="55" y="660" font-size="22">게스트 가상 주소</text><text x="440" y="660" font-size="22">게스트 물리 주소</text><text x="825" y="660" font-size="22">호스트 물리 주소</text>
+<path d="M245 653H420" stroke="#487383" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M635 653H805" stroke="#487383" stroke-width="2" marker-end="url(#arrow)"/><text x="267" y="695" font-size="18">게스트 페이지 테이블</text><text x="690" y="695" font-size="18">EPT</text>
+<text x="45" y="738" font-size="17" fill="#63717b">TLB는 변환을 캐시합니다. 캐시에 없으면 CPU가 테이블을 따라갑니다.</text>
+</g></svg>
