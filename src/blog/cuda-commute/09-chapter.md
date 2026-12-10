@@ -8,6 +8,11 @@ image:
   url: "/images/cuda-commute-series.svg"
   alt: "프로그램의 표현, CUDA 소프트웨어, GPU 하드웨어의 관계"
 tags: ["cuda", "cpp", "gpu", "cuda-commute"]
+series:
+  id: "cuda-commute"
+  title: "CUDA 출근길"
+  order: 9
+
 ---
 
 GPU의 성능은 실행 유닛의 수만으로 결정되지 않습니다. 각 명령에 필요한 데이터를 얼마나 효율적으로 공급하는지, 충분한 독립 작업이 있는지, 호스트가 작업을 얼마나 자주 제출하는지를 함께 봐야 합니다. 배열 덧셈은 계산량이 적어 이 관계를 확인하기 좋은 예입니다.

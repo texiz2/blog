@@ -1,0 +1,16 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { groupSeries } from '../../utils/series';
+const groups = groupSeries(await getCollection('blog'));
+---
+<BaseLayout pageTitle="시리즈">
+  <p class="reading-intro">하나의 주제를 앞선 개념부터 차례로 읽습니다.</p>
+  <div class="series-grid">
+    {groups.map(group => <a class="series-card" href={`/series/${group.id}/`}>
+      <span class="series-count">{group.posts.length}개 글</span>
+      <h3>{group.title}</h3>
+      <p>{group.posts[0].data.description}</p>
+    </a>)}
+  </div>
+</BaseLayout>

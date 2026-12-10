@@ -1,7 +1,5 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-const pageTitle = "Home Page";
+import BlogIndex from '../components/BlogIndex.astro';
 ---
-<BaseLayout pageTitle={pageTitle}>
-  <h2>My awesome blog subtitle</h2>
-</BaseLayout>
+<BaseLayout pageTitle="블로그"><BlogIndex /></BaseLayout>

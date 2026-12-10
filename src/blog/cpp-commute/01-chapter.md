@@ -7,6 +7,11 @@ image:
   url: "/images/cpp-commute-series.svg"
   alt: "C++ 출근길: 객체에서 기계어까지"
 tags: ["cpp", "systems", "cpp-commute"]
+series:
+  id: "cpp-commute"
+  title: "C++ 출근길"
+  order: 1
+
 ---
 
 그라데이션 설정을 복사해 다른 색상으로 편집하려면 원본과 사본을 각각 수정할 수 있어야 합니다. C++에서는 값을 저장하는 대상을 객체(object)라고 부릅니다. 정수 하나도 객체이며, 여러 필드를 묶은 구조체도 객체입니다.

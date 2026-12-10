@@ -8,6 +8,11 @@ image:
   url: "/images/cuda-commute-series.svg"
   alt: "프로그램의 표현, CUDA 소프트웨어, GPU 하드웨어의 관계"
 tags: ["cuda", "cpp", "gpu", "cuda-commute"]
+series:
+  id: "cuda-commute"
+  title: "CUDA 출근길"
+  order: 6
+
 ---
 
 GPU 메모리를 설명할 때에는 누가 접근할 수 있는지, 얼마나 오래 존재하는지, 실제 어디에 저장되는지를 구분해야 합니다. CUDA의 global·local·shared라는 이름은 이 세 질문에 모두 같은 방식으로 답하지 않습니다. 특히 local memory는 스레드 전용이라는 의미이지 반드시 SM 안의 빠른 저장 공간이라는 의미가 아닙니다.

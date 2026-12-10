@@ -8,6 +8,11 @@ image:
   url: "/images/cuda-commute-series.svg"
   alt: "프로그램의 표현, CUDA 소프트웨어, GPU 하드웨어의 관계"
 tags: ["cuda", "cpp", "gpu", "cuda-commute"]
+series:
+  id: "cuda-commute"
+  title: "CUDA 출근길"
+  order: 5
+
 ---
 
 CUDA 프로그램도 CPU에서 실행되는 프로세스로 시작합니다. 운영체제가 호스트 실행 파일을 적재하고 CPU가 `main`을 실행합니다. GPU 계산은 이 호스트 코드가 CUDA API를 통해 요청하는 작업입니다.

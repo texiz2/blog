@@ -8,6 +8,11 @@ image:
   url: "/images/cuda-commute-series.svg"
   alt: "프로그램의 표현, CUDA 소프트웨어, GPU 하드웨어의 관계"
 tags: ["cuda", "cpp", "gpu", "cuda-commute"]
+series:
+  id: "cuda-commute"
+  title: "CUDA 출근길"
+  order: 11
+
 ---
 
 GPU가 신경망 계산에 널리 쓰이는 이유를 이해하려면 “많은 덧셈을 동시에 한다”에서 한 단계 더 나아가야 합니다. 행렬 연산은 입력을 여러 출력에서 재사용할 수 있고, 이를 타일 단위로 조직하면 데이터 이동에 비해 많은 산술 연산을 수행할 수 있습니다. Tensor Core는 이러한 행렬 연산의 일부를 처리하는 특수 실행 자원입니다.

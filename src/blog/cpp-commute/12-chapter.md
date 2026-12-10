@@ -7,6 +7,11 @@ image:
   url: "/images/cpp-commute-series.svg"
   alt: "C++ 출근길: 객체에서 기계어까지"
 tags: ["cpp", "systems", "cpp-commute"]
+series:
+  id: "cpp-commute"
+  title: "C++ 출근길"
+  order: 12
+
 ---
 
 앞 편에서는 중간 객체를 처음부터 요구하지 않는 직접 생성과 NRVO를 보았습니다. 이번에는 소스의 지역 객체를 표현하기 위해 만든 메모리 연산이 일반 최적화로 사라지는 과정을 살펴봅니다. 1편과 3편에서 보았던 “객체나 참조 이름은 있지만 스택 공간이 없는 함수”로 돌아오는 것입니다.

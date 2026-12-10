@@ -7,6 +7,11 @@ image:
   url: "/images/cpp-commute-series.svg"
   alt: "C++ 출근길: 객체에서 기계어까지"
 tags: ["cpp", "systems", "cpp-commute"]
+series:
+  id: "cpp-commute"
+  title: "C++ 출근길"
+  order: 2
+
 ---
 
 앞 편의 `Gradient copy = data`는 수정할 객체를 하나 더 만들었습니다. 이번에는 화면에서 사용 중인 원본을 다른 코드에서도 수정하려고 합니다. 원본이 있는 위치를 저장하면 그 객체를 다시 찾아갈 수 있습니다. 객체의 주소를 저장하는 타입이 포인터(pointer)입니다.

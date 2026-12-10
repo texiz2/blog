@@ -7,6 +7,11 @@ image:
   url: "/images/cpp-commute-series.svg"
   alt: "C++ 출근길: 객체에서 기계어까지"
 tags: ["cpp", "systems", "cpp-commute"]
+series:
+  id: "cpp-commute"
+  title: "C++ 출근길"
+  order: 0
+
 ---
 
 C++에서 그라데이션을 복사해 편집하는 코드와, 원본에 접근해 수정하는 코드는 비슷하게 보일 수 있습니다. 여기에 `const`와 함수 반환이 붙으면 원본이 몇 개인지, 어느 쪽을 수정하는지부터 다시 확인해야 합니다. 기계어에서는 주소나 복사 명령까지 없어질 수 있으므로 소스 코드의 의미와 실제 구현도 함께 읽어야 합니다.

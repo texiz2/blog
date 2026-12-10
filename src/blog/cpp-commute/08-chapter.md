@@ -7,6 +7,11 @@ image:
   url: "/images/cpp-commute-series.svg"
   alt: "C++ 출근길: 객체에서 기계어까지"
 tags: ["cpp", "systems", "cpp-commute"]
+series:
+  id: "cpp-commute"
+  title: "C++ 출근길"
+  order: 8
+
 ---
 
 앞 편에서 기존 이름 `data`는 lvalue, 새 결과를 만드는 `make_gradient()`는 prvalue, 같은 원본을 재사용 대상으로 제공하는 `std::move(data)`는 xvalue였습니다. 이번에는 이 식들을 참조 초기화에 넣어 보겠습니다. 모든 예제의 대상 타입은 같은 `Gradient`입니다.

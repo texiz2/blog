@@ -8,6 +8,11 @@ image:
   url: "/images/cuda-commute-series.svg"
   alt: "프로그램의 표현, CUDA 소프트웨어, GPU 하드웨어의 관계"
 tags: ["cuda", "cpp", "gpu", "cuda-commute", "verification"]
+series:
+  id: "cuda-commute"
+  title: "CUDA 출근길"
+  order: 90
+
 ---
 
 이 부록은 문서의 예제를 재현하는 방법과 실제로 확인한 범위를 기록합니다. 전체 프로그램은 [examples.cu](/downloads/cuda-commute/examples.cu)에서 내려받을 수 있습니다. 설명을 위해 일부만 보여 준 본문 코드와 달리, 전체 파일에는 헤더·오류 처리·자원 정리·결과 비교와 CPU의 진입점이 포함되어 있습니다.

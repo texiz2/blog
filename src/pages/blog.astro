@@ -1,35 +1,5 @@
 ---
-import { getCollection } from "astro:content";
-import BaseLayout from '../layouts/BaseLayout.astro'
-import BlogPost from '../components/BlogPost.astro';
-import slugify from '../utils/slugify';
-const pageTitle = "Blog";
-const allPosts = await getCollection("blog");
-const sortedPosts = allPosts.sort((a, b) => {
-  const ta = new Date(a.data.pubDate).getTime();
-  const tb = new Date(b.data.pubDate).getTime();
-  return tb - ta;
-});
-const uniqueTags = [...new Set(allPosts.map((post) => post.data.tags).flat())].sort();
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BlogIndex from '../components/BlogIndex.astro';
 ---
-<BaseLayout pageTitle={pageTitle}>
-  <div class="blog-container">
-    <div class="blog-main">
-      <p>Posts about tech, development, and learning journey.</p>
-      <ul style="list-style: none; padding: 0; margin: 0;">
-        {sortedPosts.map((post) => {
-          const slug = post.data.slug ?? slugify(post.data.title);
-          return <BlogPost url={`/posts/${slug}/`} title={post.data.title} />
-        })}
-      </ul>
-    </div>
-    <aside class="blog-sidebar">
-      <h3>Tags</h3>
-      <ul class="tags-list">
-        {uniqueTags.map((tag) => (
-          <li><a href={`/tags/${slugify(tag)}`} class="tag-item">{tag}</a></li>
-        ))}
-      </ul>
-    </aside>
-  </div>
-</BaseLayout>
+<BaseLayout pageTitle="블로그"><BlogIndex /></BaseLayout>

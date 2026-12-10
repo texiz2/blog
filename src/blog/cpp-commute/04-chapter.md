@@ -7,6 +7,11 @@ image:
   url: "/images/cpp-commute-series.svg"
   alt: "C++ 출근길: 객체에서 기계어까지"
 tags: ["cpp", "systems", "cpp-commute"]
+series:
+  id: "cpp-commute"
+  title: "C++ 출근길"
+  order: 4
+
 ---
 
 앞 편의 참조와 포인터는 기존 객체에 접근하게 했습니다. 그라데이션을 그리는 코드는 설정을 읽으면 충분하지만, 편집 코드는 필드를 바꿀 수 있어야 합니다. C++의 `const`는 어느 타입을 수정 불가능하게 다룰지 표현합니다.

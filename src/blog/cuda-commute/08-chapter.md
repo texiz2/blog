@@ -8,6 +8,11 @@ image:
   url: "/images/cuda-commute-series.svg"
   alt: "프로그램의 표현, CUDA 소프트웨어, GPU 하드웨어의 관계"
 tags: ["cuda", "cpp", "gpu", "cuda-commute"]
+series:
+  id: "cuda-commute"
+  title: "CUDA 출근길"
+  order: 8
+
 ---
 
 CUDA가 PTX나 장치 바이너리를 생성한다고 해서 운영체제의 장치 관리를 우회하는 것은 아닙니다. 컴파일은 실행할 명령어를 준비하는 과정이고, 장치 접근·주소 매핑·작업 관리는 실행 환경의 책임입니다. 이 두 계층을 분리해야 CUDA와 Direct3D의 관계도 설명할 수 있습니다.

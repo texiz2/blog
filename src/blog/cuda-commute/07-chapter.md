@@ -8,6 +8,11 @@ image:
   url: "/images/cuda-commute-series.svg"
   alt: "프로그램의 표현, CUDA 소프트웨어, GPU 하드웨어의 관계"
 tags: ["cuda", "cpp", "gpu", "cuda-commute"]
+series:
+  id: "cuda-commute"
+  title: "CUDA 출근길"
+  order: 7
+
 ---
 
 GPU 작업을 요청하는 API의 반환과 GPU 작업의 완료는 같은 사건이 아닙니다. CPU는 요청을 제출한 뒤 다른 일을 할 수 있고, GPU는 나중에 그 요청을 수행할 수 있습니다. 따라서 비동기 프로그램에서는 어느 작업이 먼저 끝나야 하는지를 표현하고, 메모리가 마지막으로 사용되는 시점까지 유지해야 합니다.

@@ -7,6 +7,11 @@ image:
   url: "/images/cpp-commute-series.svg"
   alt: "C++ 출근길: 객체에서 기계어까지"
 tags: ["cpp", "systems", "cpp-commute"]
+series:
+  id: "cpp-commute"
+  title: "C++ 출근길"
+  order: 3
+
 ---
 
 앞 편에서는 `p->start`로 원본을 수정했습니다. C++의 참조(reference)는 기존 객체에 다른 이름을 붙여, 그 이름으로 필드에 직접 접근하게 합니다. 객체를 복사하는 경우와 달리 같은 필드에 접근합니다.

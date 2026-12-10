@@ -7,6 +7,11 @@ image:
   url: "/images/cpp-commute-series.svg"
   alt: "C++ 출근길: 객체에서 기계어까지"
 tags: ["cpp", "systems", "cpp-commute"]
+series:
+  id: "cpp-commute"
+  title: "C++ 출근길"
+  order: 9
+
 ---
 
 앞 편에서는 참조를 어떤 표현식에 연결할 수 있는지 확인했습니다. 컴파일이 가능한 연결이라고 해서 대상이 계속 남아 있는 것은 아닙니다. 이번에는 원본이 만들어지고 사라지는 순서를 따라가겠습니다. 객체가 유효하게 존재하는 기간을 수명(lifetime)이라고 합니다.

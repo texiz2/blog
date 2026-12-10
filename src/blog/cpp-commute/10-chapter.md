@@ -7,6 +7,11 @@ image:
   url: "/images/cpp-commute-series.svg"
   alt: "C++ 출근길: 객체에서 기계어까지"
 tags: ["cpp", "systems", "cpp-commute"]
+series:
+  id: "cpp-commute"
+  title: "C++ 출근길"
+  order: 10
+
 ---
 
 앞 편까지는 원본에 접근하는 방법과 수명을 살펴봤습니다. 이번에는 객체가 별도의 메모리를 관리하는 경우입니다. 저장 공간을 확보한 객체가 그것을 해제할 책임까지 맡는다면, 단순히 주소를 복사하는 것으로 객체 전체를 올바르게 복사할 수 있는지 생각해야 합니다.

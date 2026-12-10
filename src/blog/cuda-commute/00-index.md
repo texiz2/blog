@@ -8,6 +8,11 @@ image:
   url: "/images/cuda-commute-series.svg"
   alt: "프로그램의 표현, CUDA 소프트웨어, GPU 하드웨어의 관계"
 tags: ["cuda", "cpp", "gpu", "cuda-commute"]
+series:
+  id: "cuda-commute"
+  title: "CUDA 출근길"
+  order: 0
+
 ---
 
 GPU를 이해하려면 명령어가 실행되는 장치와 프로그램이 그 장치를 사용하는 방법을 함께 살펴봐야 합니다. CUDA 함수의 호출 방법만 알아서는 스레드 수를 늘렸는데 성능이 낮아지는 이유를 설명하기 어렵습니다. 반대로 GPU의 블록 다이어그램만 알아서는 실행 파일에 들어 있는 코드가 장치에 적재되는 경로를 설명할 수 없습니다.

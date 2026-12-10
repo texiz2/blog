@@ -7,6 +7,11 @@ image:
   url: "/images/cpp-commute-series.svg"
   alt: "C++ 출근길: 객체에서 기계어까지"
 tags: ["cpp", "systems", "cpp-commute"]
+series:
+  id: "cpp-commute"
+  title: "C++ 출근길"
+  order: 90
+
 ---
 
 본문은 C++20으로 작성했습니다. CPU 실행은 Clang 18.1.3과 GCC 13.3.0, 기계어와 LLVM 패스 관찰은 Clang/LLVM 18.1.3을 사용했습니다. 실행 환경은 x86-64 Linux(WSL)이며 CPU 어셈블리는 Intel 문법입니다. 이 조건의 관찰 결과와 다른 플랫폼에서도 지켜야 하는 언어 규칙을 본문에서 구별했습니다.

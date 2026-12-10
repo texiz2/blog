@@ -8,6 +8,11 @@ image:
   url: "/images/cuda-commute-series.svg"
   alt: "프로그램의 표현, CUDA 소프트웨어, GPU 하드웨어의 관계"
 tags: ["cuda", "cpp", "gpu", "cuda-commute"]
+series:
+  id: "cuda-commute"
+  title: "CUDA 출근길"
+  order: 3
+
 ---
 
 CUDA의 실행 구성은 물리적인 코어 배치를 지정하는 명령이 아닙니다. 개발자는 수행할 작업을 그리드·블록·스레드로 표현하고, 시스템은 사용 가능한 자원에 그 작업을 배치합니다. 이 분리가 있어야 같은 프로그램을 SM 수가 다른 장치에서 실행할 수 있습니다.

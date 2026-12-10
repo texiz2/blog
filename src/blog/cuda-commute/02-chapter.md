@@ -8,6 +8,11 @@ image:
   url: "/images/cuda-commute-series.svg"
   alt: "프로그램의 표현, CUDA 소프트웨어, GPU 하드웨어의 관계"
 tags: ["cuda", "cpp", "gpu", "cuda-commute"]
+series:
+  id: "cuda-commute"
+  title: "CUDA 출근길"
+  order: 2
+
 ---
 
 GPU의 SM(Streaming Multiprocessor)은 여러 스레드의 실행 상태를 유지하며 명령어를 실행하는 처리 단위입니다. 하나의 SM에는 스케줄러, 레지스터 파일, 산술 유닛, 메모리 접근 유닛과 온칩 저장 공간이 있습니다. GPU에는 여러 SM이 있으며 이들은 장치의 메모리 시스템을 함께 사용합니다.

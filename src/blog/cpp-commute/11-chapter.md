@@ -7,6 +7,11 @@ image:
   url: "/images/cpp-commute-series.svg"
   alt: "C++ 출근길: 객체에서 기계어까지"
 tags: ["cpp", "systems", "cpp-commute"]
+series:
+  id: "cpp-commute"
+  title: "C++ 출근길"
+  order: 11
+
 ---
 
 앞 편에서는 기존 객체로 새 객체를 초기화할 때 복사·이동 생성자가 선택되는 과정을 보았습니다. 그런데 함수가 새 결과를 반환할 때는 별도의 중간 객체를 만들지 않아도 됩니다. 여기서는 언어가 정한 직접 생성과 선택적으로 허용한 복사 생략을 나누어 보겠습니다.

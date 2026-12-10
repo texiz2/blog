@@ -8,6 +8,11 @@ image:
   url: "/images/cuda-commute-series.svg"
   alt: "프로그램의 표현, CUDA 소프트웨어, GPU 하드웨어의 관계"
 tags: ["cuda", "cpp", "gpu", "cuda-commute"]
+series:
+  id: "cuda-commute"
+  title: "CUDA 출근길"
+  order: 4
+
 ---
 
 CUDA C++ 소스에는 CPU에서 실행할 코드와 GPU에서 실행할 코드가 함께 들어갈 수 있습니다. 두 코드는 서로 다른 프로세서의 명령어가 되어야 합니다. 따라서 CUDA 프로그램의 컴파일을 이해하려면 “소스 파일 하나”와 “실행 대상 하나”를 구분해야 합니다.

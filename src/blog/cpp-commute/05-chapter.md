@@ -7,6 +7,11 @@ image:
   url: "/images/cpp-commute-series.svg"
   alt: "C++ 출근길: 객체에서 기계어까지"
 tags: ["cpp", "systems", "cpp-commute"]
+series:
+  id: "cpp-commute"
+  title: "C++ 출근길"
+  order: 5
+
 ---
 
 앞의 객체·포인터·참조 초기화는 함수 호출에도 적용됩니다. 함수가 원본의 사본을 계산할 것인지, 원본에 직접 접근할 것인지는 매개변수 타입으로 표현합니다. “값으로 전달한다”는 말을 읽을 때도 어떤 타입의 값을 전달하는지 먼저 확인해야 합니다.

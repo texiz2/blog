@@ -8,6 +8,11 @@ image:
   url: "/images/cuda-commute-series.svg"
   alt: "프로그램의 표현, CUDA 소프트웨어, GPU 하드웨어의 관계"
 tags: ["cuda", "cpp", "gpu", "cuda-commute"]
+series:
+  id: "cuda-commute"
+  title: "CUDA 출근길"
+  order: 12
+
 ---
 
 GPU 애플리케이션의 아키텍처는 빠른 커널 하나로 완성되지 않습니다. 입력을 받아 계산하고 결과를 반환하는 동안 코드·가중치·버퍼·스트림을 얼마나 오래 유지하는지, 여러 요청이 어떤 자원을 공유하는지 결정해야 합니다. 장치가 여러 개가 되면 데이터의 위치와 통신도 다시 설계해야 합니다.

@@ -8,6 +8,11 @@ image:
   url: "/images/cuda-commute-series.svg"
   alt: "프로그램의 표현, CUDA 소프트웨어, GPU 하드웨어의 관계"
 tags: ["cuda", "cpp", "gpu", "cuda-commute"]
+series:
+  id: "cuda-commute"
+  title: "CUDA 출근길"
+  order: 1
+
 ---
 
 GPU는 CPU의 명령어 일부를 대신 실행하는 단순한 ALU가 아닙니다. 독립형 GPU는 자체 명령어 실행 장치와 메모리 계층을 가진 프로세서입니다. CPU에서 실행되는 애플리케이션이 GPU를 사용하려면 작업에 필요한 코드와 데이터를 준비하고, 장치에 실행을 요청한 뒤 결과를 받아야 합니다.

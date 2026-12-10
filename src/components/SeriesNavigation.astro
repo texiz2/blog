@@ -1,0 +1,21 @@
+---
+import { postUrl } from '../utils/series';
+const { group, currentId, compact = false } = Astro.props;
+const index = group.posts.findIndex(post => post.id === currentId);
+const previous = group.posts[index - 1];
+const next = group.posts[index + 1];
+---
+<nav class="series-navigation" aria-label={compact ? '시리즈 이어 읽기' : '시리즈 목차'}>
+  <a href={`/series/${group.id}/`}><strong>{group.title}</strong></a>
+  <span class="series-position"> · {index + 1} / {group.posts.length}</span>
+  {!compact && <details>
+    <summary>전체 목차 보기</summary>
+    <ol>{group.posts.map(post => <li>
+      <a href={postUrl(post)} aria-current={post.id === currentId ? 'page' : undefined}>{post.data.title}</a>
+    </li>)}</ol>
+  </details>}
+  <div class="series-pager">
+    {previous && <a href={postUrl(previous)}><span>← 이전 글</span>{previous.data.title}</a>}
+    {next && <a href={postUrl(next)} class="next"><span>다음 글 →</span>{next.data.title}</a>}
+  </div>
+</nav>

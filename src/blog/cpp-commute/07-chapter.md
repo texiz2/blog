@@ -7,6 +7,11 @@ image:
   url: "/images/cpp-commute-series.svg"
   alt: "C++ 출근길: 객체에서 기계어까지"
 tags: ["cpp", "systems", "cpp-commute"]
+series:
+  id: "cpp-commute"
+  title: "C++ 출근길"
+  order: 7
+
 ---
 
 앞 편에서 `get_ref(data)`는 기존 원본을 나타냈고 `make_gradient()`는 새 결과를 만들었습니다. C++는 이런 표현식을 구별해서 참조를 연결할 수 있는지, 어떤 생성자나 함수를 선택할지 결정합니다. 이 구분이 값 범주(value category)입니다.

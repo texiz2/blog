@@ -7,6 +7,11 @@ image:
   url: "/images/cpp-commute-series.svg"
   alt: "C++ 출근길: 객체에서 기계어까지"
 tags: ["cpp", "systems", "cpp-commute"]
+series:
+  id: "cpp-commute"
+  title: "C++ 출근길"
+  order: 6
+
 ---
 
 앞 편에서는 매개변수의 타입으로 사본을 만들거나 원본에 연결했습니다. 반환에서도 같은 구분을 사용합니다. 함수가 어떤 결과를 제공하는지와, 호출자가 그 결과로 무엇을 선언하는지는 별도의 단계입니다.

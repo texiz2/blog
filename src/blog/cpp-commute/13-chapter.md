@@ -7,6 +7,11 @@ image:
   url: "/images/cpp-commute-series.svg"
   alt: "C++ 출근길: 객체에서 기계어까지"
 tags: ["cpp", "systems", "cpp-commute", "cuda"]
+series:
+  id: "cpp-commute"
+  title: "C++ 출근길"
+  order: 13
+
 ---
 
 앞 편에서는 원본을 찾는 주소 값이 레지스터에만 남을 수 있고, 다른 함수가 객체를 읽어야 하면 주소를 담은 메모리 배치가 필요할 수 있음을 보았습니다. CUDA 버퍼에서도 먼저 같은 구분을 합니다. CPU 쪽 관리 객체, 그 객체가 가진 장치 주소, GPU 메모리의 실제 원소는 서로 다른 대상입니다.

@@ -1,0 +1,21 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { groupSeries, postUrl } from '../../utils/series';
+export async function getStaticPaths() {
+  return groupSeries(await getCollection('blog')).map(group => ({ params: { series: group.id }, props: { group } }));
+}
+const { group } = Astro.props;
+---
+<BaseLayout pageTitle={group.title}>
+  <p class="breadcrumb"><a href="/series/">모든 시리즈</a></p>
+  <p class="reading-intro">{group.posts.length}개 글 · 아래 순서대로 이어집니다.</p>
+  <a href={postUrl(group.posts[0])}>처음부터 읽기 →</a>
+  <ol class="post-list">
+    {group.posts.map((post, index) => <li>
+      <span class="series-count">{index + 1} / {group.posts.length}</span>
+      <h3><a href={postUrl(post)}>{post.data.title}</a></h3>
+      <p>{post.data.description}</p>
+    </li>)}
+  </ol>
+</BaseLayout>

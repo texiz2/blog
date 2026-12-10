@@ -8,6 +8,11 @@ image:
   url: "/images/cuda-commute-series.svg"
   alt: "프로그램의 표현, CUDA 소프트웨어, GPU 하드웨어의 관계"
 tags: ["cuda", "cpp", "gpu", "cuda-commute"]
+series:
+  id: "cuda-commute"
+  title: "CUDA 출근길"
+  order: 10
+
 ---
 
 공유 메모리는 블록 안의 스레드들이 데이터를 교환할 수 있는 온칩 저장 공간입니다. 블록이 한 SM에 배치된다는 규칙과 함께 이해해야 합니다. 프로그램은 이 공간에 어떤 값을 저장하고 언제 다른 스레드가 읽을지 직접 결정합니다.
