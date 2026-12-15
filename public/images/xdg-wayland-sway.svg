@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 458" role="img" aria-labelledby="title desc">
+<title id="title">Sway의 두 작업 공간과 Firefox의 새 탭</title>
+<desc id="desc">작업 공간 1의 VS Code에서 보낸 HTTPS 주소가 작업 공간 2의 기존 Firefox 창에서 GitHub 탭으로 열린다.</desc>
+<rect width="960" height="458" rx="12" fill="#101d30"/>
+<g font-family="system-ui,sans-serif" fill="#eef5ff">
+<g font-size="25" font-weight="600"><text x="38" y="52">1:dev</text><text x="554" y="52">2</text></g>
+<g font-size="19" fill="#b5c8df"><text x="127" y="50">현재 작업 공간</text><text x="596" y="50">다른 작업 공간</text></g>
+<rect x="34" y="80" width="370" height="280" rx="13" fill="#1d324b" stroke="#60d8c0" stroke-width="3"/>
+<rect x="556" y="80" width="370" height="280" rx="13" fill="#1d324b" stroke="#56708c" stroke-width="2"/>
+<g font-size="22" text-anchor="middle"><text x="219" y="118">VS Code</text><text x="741" y="118">Firefox</text></g>
+<path stroke="#506783" d="M35 136H403M557 136H925"/>
+<rect x="66" y="211" width="306" height="59" rx="8" fill="#72e2c8"/>
+<text x="219" y="248" font-size="22" fill="#0c2630" font-weight="600" text-anchor="middle">Continue with GitHub</text>
+<rect x="572" y="150" width="133" height="48" rx="7" fill="#304760"/>
+<rect x="713" y="150" width="150" height="48" rx="7" fill="#ffcd80"/>
+<rect x="572" y="192" width="338" height="150" rx="4" fill="#ecf2f7"/>
+<g font-size="19" text-anchor="middle"><text x="638" y="179">Docs</text><text x="788" y="179" fill="#142233" font-weight="700">GitHub</text></g>
+<g fill="#9aacc1"><rect x="601" y="222" width="135" height="15" rx="5"/><rect x="601" y="257" width="273" height="9" rx="4"/><rect x="601" y="280" width="215" height="9" rx="4"/><rect x="601" y="303" width="245" height="9" rx="4"/></g>
+<path d="M372 240H478V133H788V143" stroke="#ffcd80" stroke-width="4" fill="none" stroke-dasharray="8 6"/>
+<path d="M779 137L788 149L797 137Z" fill="#ffcd80"/>
+<text x="477" y="113" text-anchor="middle" fill="#ffcd80" font-family="monospace" font-size="21">https://</text>
+<g font-size="22" text-anchor="middle"><text x="219" y="414" fill="#72e2c8">창 배치 그대로</text><text x="741" y="414" fill="#ffcd80">기존 창에 탭 하나 추가</text></g>
+</g></svg>
