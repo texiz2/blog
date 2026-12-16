@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 516" role="img" aria-labelledby="title desc">
+<title id="title">예약 요청을 전달하는 세 가지 경로</title>
+<desc id="desc">에이전트는 제공된 앱 기능이나 웹 세션 또는 제휴 API를 이용한다. 예약 서버에서 좌석을 확인하고 예약 번호를 발급한다.</desc>
+<defs>
+ <marker id="end" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path fill="#adbed3" d="M0 0L7 3.5L0 7Z"/></marker>
+</defs>
+<rect width="960" height="516" rx="14" fill="#101e31"/>
+<g font-family="system-ui,sans-serif" text-anchor="middle" fill="#f1f6fd">
+<text x="480" y="57" font-size="32" font-weight="650">에이전트의 예약 요청</text>
+<g fill="none" stroke="#adbed3" stroke-width="3">
+ <path d="M480 78V104H170V142" marker-end="url(#end)"/>
+ <path d="M480 104V142" marker-end="url(#end)"/>
+ <path d="M480 104H790V142" marker-end="url(#end)"/>
+ <path d="M170 302V340H790V302M480 302V378" marker-end="url(#end)"/>
+</g>
+<g stroke-width="2">
+ <rect x="30" y="155" width="280" height="147" rx="16" fill="#183c41" stroke="#67d8c3"/>
+ <rect x="340" y="155" width="280" height="147" rx="16" fill="#203655" stroke="#95c4ff"/>
+ <rect x="650" y="155" width="280" height="147" rx="16" fill="#40332b" stroke="#ffcc89"/>
+</g>
+<g font-size="29" font-weight="650">
+ <text x="170" y="209" fill="#80e7d2">설치된 앱</text>
+ <text x="480" y="209" fill="#abcfff">브라우저</text>
+ <text x="790" y="209" fill="#ffcf91">제휴 API</text>
+</g>
+<g font-size="24">
+ <text x="170" y="263">공개된 기능 호출</text>
+ <text x="480" y="263">웹 세션으로 제출</text>
+ <text x="790" y="263">위임받은 권한 사용</text>
+</g>
+<rect x="30" y="390" width="900" height="94" rx="16" fill="#e3edf8"/>
+<text x="480" y="448" font-size="29" font-weight="600" fill="#172d48">예약 서버에서 좌석 확인 후 예약 번호 발급</text>
+</g></svg>
