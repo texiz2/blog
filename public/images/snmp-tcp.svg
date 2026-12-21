@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 310">
+<rect width="800" height="310" fill="#112638" rx="14"/>
+<g font-family="sans-serif" text-anchor="middle" fill="#fff" font-size="22">
+<text x="400" y="44" fill="#79dfcf">TCP · 127.0.0.1</text>
+<text x="140" y="95">client</text><text x="660" y="95">server</text>
+<path d="M195 88H604l-12 -7m12 7-12 7M400 108v36m-6 -8 6 8 6 -8" fill="none" stroke="#79dfcf" stroke-width="3"/>
+<text x="400" y="79">hello</text>
+<text x="400" y="174">Linux · /proc/net/snmp</text>
+<path d="M400 188v32m-6 -8 6 8 6 -8M478 246H650l-12 -7m12 7-12 7M650 266H478l12 -7m-12 7 12 7" fill="none" stroke="#ffc877" stroke-width="3"/>
+<text x="400" y="261">snmpd</text><text x="720" y="261">snmpget</text><text x="564" y="228" fill="#ffc877" font-size="18">UDP 1161</text>
+</g></svg>
