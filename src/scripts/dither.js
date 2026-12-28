@@ -13,7 +13,7 @@ function render() {
   const { clientWidth: w, clientHeight: h } = background;
   if (!w || !h) return;
   const mobile = matchMedia('(max-width: 600px)').matches;
-  const size = mobile ? 1.6 : 2.5;
+  const size = mobile ? 1.2 : 1.5;
   const cols = canvas.width = Math.ceil(w / size);
   const rows = canvas.height = Math.ceil(h / size);
   const scale = Math.max(w / source.width, h / source.height);
@@ -28,7 +28,7 @@ function render() {
       const i = (y * cols + x) * 4;
       const luma = 0.2126 * pixels[i] + 0.7152 * pixels[i+1] + 0.0722 * pixels[i+2];
       // Map the parchment and dark ink to opposite ends of the Bayer grid.
-      const coverage = (220 - luma) / 158;
+      const coverage = (204 - luma) / 116;
       const threshold = (bayer[(y % 4) * 4 + x % 4] + 0.5) / 16;
       pixels.set(coverage > threshold ? ink : paper, i);
     }
@@ -37,7 +37,7 @@ function render() {
 }
 
 const ink = [53, 64, 74, 255];
-const paper = [249, 238, 218, 255];
+const paper = [255, 254, 251, 255];
 if (background && ctx) {
   source.onload = () => {
     background.append(canvas);

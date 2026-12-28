@@ -298,7 +298,7 @@ body { isolation: isolate; min-height: 100vh; }
   z-index: -1;
   pointer-events: none;
   background: linear-gradient(rgb(37 105 111 / 11%), rgb(47 76 126 / 11%)), url('/images/pine-scholar.png') center 60% / cover no-repeat;
-  opacity: 0.32;
+  opacity: 0.25;
 }
 .site-background canvas {
   display: block;
