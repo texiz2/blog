@@ -301,7 +301,28 @@ body { isolation: isolate; min-height: 100vh; }
   background: linear-gradient(rgb(37 105 111 / 11%), rgb(47 76 126 / 11%)), url('/images/pine-scholar.png') center 60% / cover no-repeat;
   opacity: 0.25;
 }
+.site-background.dither-ready { background: #08648a; }
+/* Only the color layer moves. The canvas above it masks the paper and ink. */
+.site-background.dither-ready::before {
+  content: "";
+  position: absolute;
+  inset: -35%;
+  background: linear-gradient(to bottom right,
+    #1d227e 20%, #0d498a 31%, #075d84 41%, #028477 52%, #00935f 61%, #006f98 80%);
+  transform: translate3d(0, 0, 0);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .site-background.dither-ready::before {
+    animation: ink-flow 24s ease-in-out infinite;
+  }
+}
+@keyframes ink-flow {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  25% { transform: translate3d(-13%, -16%, 0); }
+  75% { transform: translate3d(13%, 16%, 0); }
+}
 .site-background canvas {
+  position: relative;
   display: block;
   image-rendering: pixelated;
 }
