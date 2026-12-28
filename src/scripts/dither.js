@@ -13,7 +13,7 @@ function render() {
   const { clientWidth: w, clientHeight: h } = background;
   if (!w || !h) return;
   const mobile = matchMedia('(max-width: 600px)').matches;
-  const size = mobile ? 2 : 3.2;
+  const size = mobile ? 1.6 : 2.5;
   const cols = canvas.width = Math.ceil(w / size);
   const rows = canvas.height = Math.ceil(h / size);
   const scale = Math.max(w / source.width, h / source.height);
