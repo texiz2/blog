@@ -13,9 +13,14 @@ function render() {
   const { clientWidth: w, clientHeight: h } = background;
   if (!w || !h) return;
   const mobile = matchMedia('(max-width: 600px)').matches;
-  const size = mobile ? 1.2 : 1.5;
-  const cols = canvas.width = Math.ceil(w / size);
-  const rows = canvas.height = Math.ceil(h / size);
+  // Keep every Bayer cell the same number of physical pixels. Stretching
+  // the grid to fit the viewport can double alternating rows halfway down.
+  const ratio = window.devicePixelRatio;
+  const pitch = Math.max(1, Math.round((mobile ? 1.2 : 1.5) * ratio));
+  const cols = canvas.width = Math.ceil(w * ratio / pitch);
+  const rows = canvas.height = Math.ceil(h * ratio / pitch);
+  canvas.style.width = `${cols * pitch / ratio}px`;
+  canvas.style.height = `${rows * pitch / ratio}px`;
   const scale = Math.max(w / source.width, h / source.height);
   const sw = w / scale, sh = h / scale;
   ctx.drawImage(source, (source.width - sw) * (mobile ? 0.23 : 0.5),
@@ -42,6 +47,14 @@ if (background && ctx) {
   source.onload = () => {
     background.append(canvas);
     new ResizeObserver(render).observe(background);
+    function watchResolution() {
+      const query = matchMedia(`(resolution: ${window.devicePixelRatio}dppx)`);
+      query.addEventListener('change', () => {
+        render();
+        watchResolution();
+      }, { once: true });
+    }
+    watchResolution();
   };
   source.src = '/images/pine-scholar.png';
 }
