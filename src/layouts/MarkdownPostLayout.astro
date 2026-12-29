@@ -1,4 +1,5 @@
 ---
+import { siteName } from '../site.js';
 import BaseLayout from './BaseLayout.astro';
 const { frontmatter } = Astro.props;
 ---
@@ -8,7 +9,7 @@ const { frontmatter } = Astro.props;
       <time datetime={frontmatter.pubDate.toISOString()}>
         {frontmatter.pubDate.toLocaleDateString('ko-KR', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'Asia/Seoul' })}
       </time>
-      <span class="author">By {frontmatter.author}</span>
+      <span class="author">By {siteName}</span>
     </div>
     
     <figure style="margin: 1.5rem 0;">

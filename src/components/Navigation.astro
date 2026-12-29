@@ -1,8 +1,10 @@
 ---
-const path = Astro.url.pathname;
+const path = Astro.url.pathname.replace(/\/$/, '');
 ---
-<div id="main-menu" class="nav-links">
-  <a href="/" aria-current={path === '/' || path === '/blog/' ? 'page' : undefined}>글 목록</a>
-  <a href="/tags/" aria-current={path.startsWith('/tags/') ? 'page' : undefined}>태그</a>
-  <a href="/about/" aria-current={path === '/about/' ? 'page' : undefined}>소개</a>
-</div>
+<nav aria-label="주 메뉴">
+  <a href="/" aria-current={path === '' || path === '/blog' ? 'page' : path.startsWith('/posts/') ? 'location' : undefined}>Posts</a>
+  <span aria-hidden="true">/</span>
+  <a href="/tags/" aria-current={path === '/tags' ? 'page' : path.startsWith('/tags/') ? 'location' : undefined}>Tag</a>
+  <span aria-hidden="true">/</span>
+  <a href="/about/" aria-current={path === '/about' ? 'page' : undefined}>About</a>
+</nav>

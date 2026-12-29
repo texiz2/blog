@@ -5,16 +5,15 @@ import slugify from '../../utils/slugify';
 
 const allPosts = await getCollection("blog");
 const uniqueTags = [...new Set(allPosts.map((post) => post.data.tags).flat())];
-const pageTitle = "Tag Index";
+const pageTitle = "Tag";
 ---
 
 <BaseLayout pageTitle={pageTitle}>
-  <div>
-    <h1>Tags</h1>
+  <ul class="post-list">
     {uniqueTags.map((tag) => (
-      <p>
-        <a href={`/tags/${slugify(tag)}`}>{tag}</a>
-      </p>
+      <li>
+        <a href={`/tags/${slugify(tag)}/`}>{tag}</a>
+      </li>
     ))}
-  </div>
+  </ul>
 </BaseLayout>

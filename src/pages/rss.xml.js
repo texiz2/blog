@@ -1,3 +1,4 @@
+import { siteName } from '../site.js';
 import rss from '@astrojs/rss';
 import { getCollection } from 'astro:content';
 import slugify from '../utils/slugify';
@@ -5,8 +6,8 @@ import slugify from '../utils/slugify';
 export async function GET(context) {
   const posts = await getCollection('blog');
   return rss({
-    title: 'Astro Learner | Blog',
-    description: 'My journey learning Astro',
+    title: siteName,
+    description: 'Systems programming and graphics',
     site: context.site,
     items: posts.map((post) => ({
       title: post.data.title,
@@ -14,6 +15,6 @@ export async function GET(context) {
       description: post.data.description,
       link: `/posts/${post.data.slug ?? slugify(post.data.title)}/`,
     })),
-    customData: `<language>en-us</language>`,
+    customData: `<language>ko-KR</language>`,
   });
 }
