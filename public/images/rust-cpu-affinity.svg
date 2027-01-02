@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 192">
+<rect width="800" height="192" fill="#f6f8fb"/>
+<path d="M120 54H762M120 138H762" stroke="#c5cfda" stroke-dasharray="5 5"/>
+<g font-family="monospace" font-size="22" fill="#203044">
+<text x="32" y="62">CPU 2</text><text x="32" y="146">CPU 0</text>
+<g fill="#174c58"><rect x="125" y="26" width="290" height="56" rx="9"/><rect x="510" y="110" width="250" height="56" rx="9"/></g>
+<path d="M415 54H441Q462 54 462 75V117Q462 138 483 138H501m-10-10 10 10-10 10" fill="none" stroke="#cd5726" stroke-width="4"/>
+<g fill="white" text-anchor="middle"><text x="270" y="62">set_for_current</text><text x="635" y="146">println!("Hello")</text></g></g></svg>
